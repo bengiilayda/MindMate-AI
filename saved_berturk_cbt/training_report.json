@@ -1,0 +1,189 @@
+{
+  "base_model": "dbmdz/bert-base-turkish-cased",
+  "total_samples": 88,
+  "train_samples": 70,
+  "val_samples": 18,
+  "epochs": 6,
+  "best_val": {
+    "emo_acc": 83.3,
+    "emo_f1": 0.818,
+    "emo_cm": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "dist_acc": 33.3,
+    "dist_f1": 0.322,
+    "errors": [
+      {
+        "text": "İnsanların mesafeli durması kesin benden uzaklaştıkları anlamına geliyor.",
+        "true_emotion": "Üzüntü / Kırgınlık",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Zihin Okuma & Kişiselleştirme",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Geç kalırsam hoca kesin bana tavır alacak ve gözünden düşeceğim.",
+        "true_emotion": "Kaygı / Telaş & Endişe",
+        "pred_emotion": "Kaygı / Telaş & Endişe",
+        "true_distortion": "Zihin Okuma & Kişiselleştirme",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Bu kadar sorumsuzluk karşısında sakin kalmak gerçekten çok zor.",
+        "true_emotion": "Öfke / Hayal Kırıklığı",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Meli / Malı Katı Kuralları",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Bir hatayı abartıp tüm sürece mal etmemeye çalışıyorum.",
+        "true_emotion": "Nötr / Umutlu",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Felaketleştirme",
+        "pred_distortion": "Zihin Okuma & Kişiselleştirme"
+      },
+      {
+        "text": "Bir şeyi eksik mi bıraktım diye sürekli başa dönüp kontrol etme isteği duyuyorum.",
+        "true_emotion": "Kaygı / Telaş & Endişe",
+        "pred_emotion": "Kaygı / Telaş & Endişe",
+        "true_distortion": "Meli / Malı Katı Kuralları",
+        "pred_distortion": "Felaketleştirme"
+      },
+      {
+        "text": "Bugün kendime anlayışlı yaklaşmayı seçiyorum, umudum yerinde.",
+        "true_emotion": "Nötr / Umutlu",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Meli / Malı Katı Kuralları",
+        "pred_distortion": "Felaketleştirme"
+      },
+      {
+        "text": "Planladığım gibi gitmeyen bu süreç beni duygusal olarak çok yordu.",
+        "true_emotion": "Üzüntü / Kırgınlık",
+        "pred_emotion": "Üzüntü / Kırgınlık",
+        "true_distortion": "Duygusal Çıkarsama",
+        "pred_distortion": "Felaketleştirme"
+      },
+      {
+        "text": "Bu tabloyla karşılaşmak moralimi bozdu ve öfkelendirdi.",
+        "true_emotion": "Öfke / Hayal Kırıklığı",
+        "pred_emotion": "Öfke / Hayal Kırıklığı",
+        "true_distortion": "Duygusal Çıkarsama",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Sunumda tek bir takılma yaşarsam rezil olacağım diye endişeleniyorum.",
+        "true_emotion": "Kaygı / Telaş & Endişe",
+        "pred_emotion": "Kaygı / Telaş & Endişe",
+        "true_distortion": "Felaketleştirme",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Küçük de olsa ilerleme kaydettiğimi görmek beni motive ediyor.",
+        "true_emotion": "Nötr / Umutlu",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Aşırı Genelleme",
+        "pred_distortion": "Meli / Malı Katı Kuralları"
+      },
+      {
+        "text": "Hiçbir şey eskisi kadar keyif vermiyor, içimde boşluk var.",
+        "true_emotion": "Üzüntü / Kırgınlık",
+        "pred_emotion": "Üzüntü / Kırgınlık",
+        "true_distortion": "Aşırı Genelleme",
+        "pred_distortion": "Duygusal Çıkarsama"
+      },
+      {
+        "text": "Her şeyin mükemmel olması gerekmediğini kabul etmek beni rahatlattı.",
+        "true_emotion": "Nötr / Umutlu",
+        "pred_emotion": "Nötr / Umutlu",
+        "true_distortion": "Meli / Malı Katı Kuralları",
+        "pred_distortion": "Zihin Okuma & Kişiselleştirme"
+      },
+      {
+        "text": "Sınırlarımın zorlandığını hissettiğimde öfkem yükseliyor.",
+        "true_emotion": "Öfke / Hayal Kırıklığı",
+        "pred_emotion": "Üzüntü / Kırgınlık",
+        "true_distortion": "Meli / Malı Katı Kuralları",
+        "pred_distortion": "Felaketleştirme"
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.9767,
+      "val_emo_acc": 27.8,
+      "val_emo_f1": 0.232,
+      "val_dist_acc": 16.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.5516,
+      "val_emo_acc": 55.6,
+      "val_emo_f1": 0.48,
+      "val_dist_acc": 33.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.1479,
+      "val_emo_acc": 72.2,
+      "val_emo_f1": 0.708,
+      "val_dist_acc": 27.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.6511,
+      "val_emo_acc": 83.3,
+      "val_emo_f1": 0.818,
+      "val_dist_acc": 22.2
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2353,
+      "val_emo_acc": 83.3,
+      "val_emo_f1": 0.818,
+      "val_dist_acc": 33.3
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8028,
+      "val_emo_acc": 83.3,
+      "val_emo_f1": 0.831,
+      "val_dist_acc": 33.3
+    }
+  ],
+  "emotion_labels": [
+    "Kaygı / Telaş & Endişe",
+    "Üzüntü / Kırgınlık",
+    "Öfke / Hayal Kırıklığı",
+    "Nötr / Umutlu"
+  ],
+  "distortion_labels": [
+    "Felaketleştirme",
+    "Zihin Okuma & Kişiselleştirme",
+    "Aşırı Genelleme",
+    "Meli / Malı Katı Kuralları",
+    "Duygusal Çıkarsama"
+  ]
+}
